@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Switch control illustration">
+  <rect width="240" height="180" rx="16" fill="#0D0D0D"/>
+  <rect x="58" y="46" width="124" height="88" rx="12" fill="#F5F5F5"/>
+  <rect x="78" y="66" width="44" height="12" rx="6" fill="#D4AF37"/>
+  <rect x="78" y="88" width="84" height="12" rx="6" fill="#1A1A1A"/>
+  <circle cx="152" cy="90" r="18" fill="#D4AF37"/>
+</svg>

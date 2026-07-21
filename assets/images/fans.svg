@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Fan illustration">
+  <rect width="240" height="180" rx="16" fill="#0D0D0D"/>
+  <circle cx="120" cy="90" r="42" fill="#D4AF37"/>
+  <circle cx="120" cy="90" r="22" fill="#FFF"/>
+  <path d="M120 44v20M120 116v20M76 90h20M144 90h20M91 75l14 14M135 119l14-14M91 105l14-14M135 61l14 14" stroke="#E9CE73" stroke-width="8" stroke-linecap="round"/>
+</svg>

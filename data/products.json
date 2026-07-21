@@ -1,0 +1,56 @@
+[
+  {
+    "id": "led-001",
+    "name": "Aurelia LED Panel",
+    "description": "Slim panel light with uniform illumination for offices and homes.",
+    "price": "From $48",
+    "category": "panel-lights",
+    "image": "images/track-lights.png",
+    "specifications": ["3000K/4000K", "Energy efficient", "Low glare"]
+  },
+  {
+    "id": "pwr-001",
+    "name": "VoltPro Driver",
+    "description": "Compact power supply with overload protection for long-term stability.",
+    "price": "From $32",
+    "category": "power",
+    "image": "assets/images/power.svg",
+    "specifications": ["Wide input range", "Safe operation", "Durable housing"]
+  },
+  {
+    "id": "lock-001",
+    "name": "SecureLite Smart Lock",
+    "description": "Bluetooth-enabled locking system with tamper alerts and keypad access.",
+    "price": "From $89",
+    "category": "smart-locks",
+    "image": "images/smart-locks.png",
+    "specifications": ["App control", "Auto-lock", "Battery backup"]
+  },
+  {
+    "id": "fan-001",
+    "name": "Nova Ceiling Fan",
+    "description": "Modern ceiling fan with quiet motor and efficient airflow management.",
+    "price": "From $67",
+    "category": "fans",
+    "image": "images/Fans.png",
+    "specifications": ["3-speed control", "Low noise", "Energy saving"]
+  },
+  {
+    "id": "ctrl-001",
+    "name": "Edge Touch Switch",
+    "description": "Minimalist wall switch with responsive touch controls and sleek finish.",
+    "price": "From $24",
+    "category": "controls",
+    "image": "assets/images/controls.svg",
+    "specifications": ["Touch sensitive", "Modern design", "Easy install"]
+  },
+  {
+    "id": "led-002",
+    "name": "LumenGuard Flood Light",
+    "description": "High-output flood light ideal for exteriors and industrial applications.",
+    "price": "From $54",
+    "category": "lighting",
+    "image": "images/track-lights.png",
+    "specifications": ["IP65 rated", "High brightness", "Weather resistant"]
+  }
+]

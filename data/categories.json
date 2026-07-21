@@ -1,0 +1,38 @@
+[
+  {
+    "id": "lighting",
+    "title": "LED Lighting",
+    "description": "Indoor and outdoor lighting solutions designed for performance and style.",
+    "image": "images/track-lights.png"
+  },
+  {
+    "id": "power",
+    "title": "Power Supplies",
+    "description": "Efficient power conversion and protection for residential and commercial systems.",
+    "image": "assets/images/power.svg"
+  },
+  {
+    "id": "smart-locks",
+    "title": "Smart Locks",
+    "description": "Reliable access control products for homes, offices, and modern properties.",
+    "image": "images/smart-locks.png"
+  },
+  {
+    "id": "fans",
+    "title": "Fans",
+    "description": "High-performance ventilation options for comfort and energy efficiency.",
+    "image": "images/Fans.png"
+  },
+  {
+    "id": "panel-lights",
+    "title": "Panel Lights",
+    "description": "Sleek panel lighting for contemporary interiors and commercial spaces.",
+    "image": "assets/images/panels.svg"
+  },
+  {
+    "id": "controls",
+    "title": "Switches & Controls",
+    "description": "Modern control products for safe, intuitive electrical operation.",
+    "image": "assets/images/controls.svg"
+  }
+]

@@ -1,0 +1,127 @@
+/* =====================================================
+   BROXEL — ANIMATIONS STYLESHEET
+   Fade-in, slide-up, hover effects, scroll-triggered reveals
+   ===================================================== */
+
+/* ---------- Keyframes ---------- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatY {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+/* ---------- Base states (before reveal) ----------
+   Elements start hidden/offset, then js/ui.js adds
+   the ".in-view" class via IntersectionObserver to
+   trigger the animation once, on scroll. */
+.fade-in {
+  opacity: 0;
+  animation: none;
+}
+
+.fade-in.in-view {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+.slide-up {
+  opacity: 0;
+  animation: none;
+}
+
+.slide-up.in-view {
+  animation: slideUp 0.7s ease forwards;
+}
+
+/* Stagger children slightly when a parent grid reveals */
+.why-grid.in-view .why-card:nth-child(1) { animation-delay: 0s; }
+.why-grid.in-view .why-card:nth-child(2) { animation-delay: 0.1s; }
+.why-grid.in-view .why-card:nth-child(3) { animation-delay: 0.2s; }
+.why-grid.in-view .why-card:nth-child(4) { animation-delay: 0.3s; }
+
+.categories-grid.in-view .category-card:nth-child(n) { animation: slideUp 0.6s ease forwards; }
+.products-grid.in-view .product-card:nth-child(n) { animation: slideUp 0.6s ease forwards; }
+
+/* ---------- Hover Effects ---------- */
+.category-card,
+.product-card,
+.why-card,
+.mv-card,
+.stat-box {
+  will-change: transform;
+}
+
+.btn {
+  will-change: transform;
+}
+
+/* Subtle float for hero content */
+.hero-content {
+  animation: fadeIn 1s ease;
+}
+
+/* Logo gentle float on hover */
+.logo img {
+  transition: transform var(--transition-fast);
+}
+
+.logo:hover img {
+  transform: rotate(-4deg) scale(1.05);
+}
+
+/* Loading spinner (used by loader.js while fetching JSON) */
+.loading-spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid var(--color-light-gray);
+  border-top-color: var(--color-gold);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: 60px auto;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Smooth appearance for dynamically injected cards */
+.category-card,
+.product-card {
+  animation: fadeIn 0.5s ease;
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

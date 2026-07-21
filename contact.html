@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Broxel</title>
+    <meta name="description" content="Contact Broxel for premium electrical products, custom recommendations, and support." />
+    <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+  </head>
+  <body>
+    <header class="navbar" id="navbar">
+      <div class="container navbar-inner">
+        <a href="index.html" class="logo">
+          <img src="assets/logo/logo.svg" alt="Broxel Logo" />
+          <span class="logo-text">BROXEL</span>
+        </a>
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <section class="page-header">
+      <div class="container fade-in">
+        <p class="hero-eyebrow">Let's Talk</p>
+        <h1>Get in <span class="gold-text">Touch</span></h1>
+        <p class="hero-subtitle">Tell us about your project and our team will help you find the right electrical products.</p>
+      </div>
+    </section>
+
+    <section class="contact-section container">
+      <div class="contact-info slide-up">
+        <h2>Contact Information</h2>
+        <div class="contact-item"><strong>Phone:</strong> <span id="contactPhone">--</span></div>
+        <div class="contact-item"><strong>Email:</strong> <span id="contactEmail">--</span></div>
+        <div class="contact-item"><strong>Address:</strong> <span id="contactAddress">--</span></div>
+        <div class="social-links">
+          <a href="https://wa.me/201240017871" target="_blank" rel="noopener" aria-label="WhatsApp">📱</a>
+          <a href="mailto:info@broxel.com" aria-label="Email">✉️</a>
+        </div>
+      </div>
+
+      <form class="contact-form slide-up" id="contactForm">
+        <h2>Send a Message</h2>
+        <label for="name">Full Name</label>
+        <input id="name" name="name" type="text" required />
+        <label for="email">Email Address</label>
+        <input id="email" name="email" type="email" required />
+        <label for="message">Project Details</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button type="submit" class="btn btn-gold">Send Message</button>
+        <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section class="map-section container">
+      <div class="map-wrapper">
+        <iframe title="Broxel location" src="https://www.google.com/maps?q=Suez%20Egypt&z=10&output=embed" loading="lazy" style="border:0; width:100%; min-height:320px;"></iframe>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo">
+            <img src="assets/logo/logo.svg" alt="Broxel Logo" />
+            <span class="logo-text">BROXEL</span>
+          </a>
+          <p>Premium electrical products for a smarter, brighter world.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col" id="footerCategories">
+          <h4>Categories</h4>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p id="footerPhone">Phone: --</p>
+          <p id="footerEmail">Email: --</p>
+          <a id="footerWhatsapp" href="https://wa.me/201240017871" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Broxel. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <a id="floatingWhatsapp" href="https://wa.me/201240017871" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
+      <img src="assets/icons/whatsapp.svg" alt="WhatsApp" />
+    </a>
+
+    <script src="js/config.js"></script>
+    <script src="js/loader.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

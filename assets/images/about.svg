@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Broxel engineering illustration">
+  <rect width="800" height="560" rx="24" fill="#F5F5F5"/>
+  <rect x="92" y="120" width="616" height="320" rx="24" fill="#FFFFFF" stroke="#D4AF37" stroke-width="6"/>
+  <rect x="138" y="168" width="180" height="120" rx="16" fill="#0D0D0D"/>
+  <rect x="348" y="168" width="220" height="24" rx="12" fill="#D4AF37"/>
+  <rect x="348" y="214" width="180" height="24" rx="12" fill="#E9CE73"/>
+  <rect x="138" y="334" width="430" height="70" rx="16" fill="#1A1A1A"/>
+  <circle cx="604" cy="366" r="56" fill="#D4AF37"/>
+  <path d="M582 366h44" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <path d="M604 344v44" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+</svg>

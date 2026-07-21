@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Power illustration">
+  <rect width="240" height="180" rx="16" fill="#1A1A1A"/>
+  <rect x="46" y="38" width="148" height="104" rx="16" fill="#F5F5F5"/>
+  <rect x="72" y="60" width="96" height="16" rx="8" fill="#D4AF37"/>
+  <rect x="72" y="86" width="68" height="16" rx="8" fill="#0D0D0D"/>
+  <circle cx="152" cy="94" r="20" fill="#D4AF37"/>
+</svg>
