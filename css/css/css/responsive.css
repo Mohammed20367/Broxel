@@ -9,6 +9,13 @@
     font-size: 2.6rem;
   }
 
+  .categories-grid,
+  .products-grid,
+  .why-grid,
+  .mission-vision-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .intro-section,
   .about-story,
   .contact-section {
@@ -72,6 +79,7 @@
 
   .hero-content {
     margin: 0 auto;
+    text-align: center;
   }
 
   .hero h1 {
@@ -93,6 +101,13 @@
 
   .section-heading h2 {
     font-size: 1.7rem;
+  }
+
+  .categories-grid,
+  .products-grid,
+  .why-grid,
+  .mission-vision-grid {
+    grid-template-columns: 1fr;
   }
 
   .categories-section,
@@ -126,6 +141,7 @@
 
   .filter-bar-inner {
     flex-direction: column;
+    align-items: stretch;
   }
 
   .search-input,
@@ -190,7 +206,8 @@
     width: 50px;
     height: 50px;
     bottom: 16px;
-    right: 16px;
+    left: 16px;
+    right: auto;
   }
 
   .whatsapp-float img {

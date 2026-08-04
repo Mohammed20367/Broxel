@@ -1,38 +1,38 @@
 [
   {
     "id": "lighting",
-    "title": "LED Lighting",
-    "description": "Indoor and outdoor lighting solutions designed for performance and style.",
+    "title": "إضاءة LED",
+    "description": "حلول إضاءة متطورة توفر سطوعًا متميزًا وراحة بصرية عالية في كل مساحة.",
     "image": "images/track-lights.png"
   },
   {
     "id": "power",
-    "title": "Power Supplies",
-    "description": "Efficient power conversion and protection for residential and commercial systems.",
+    "title": "مزودات الطاقة",
+    "description": "أنظمة طاقة موثوقة ومناسبة للمشاريع السكنية والتجارية والصناعية.",
     "image": "assets/images/power.svg"
   },
   {
     "id": "smart-locks",
-    "title": "Smart Locks",
-    "description": "Reliable access control products for homes, offices, and modern properties.",
+    "title": "الأقفال الذكية",
+    "description": "تقنيات أمان حديثة تعزز الراحة والاحتياطية في المنازل والمكاتب.",
     "image": "images/smart-locks.png"
   },
   {
     "id": "fans",
-    "title": "Fans",
-    "description": "High-performance ventilation options for comfort and energy efficiency.",
+    "title": "المراوح",
+    "description": "مراوح عالية الأداء توفر تهوية فعالة وراحة مستدامة في مختلف البيئات.",
     "image": "images/Fans.png"
   },
   {
     "id": "panel-lights",
-    "title": "Panel Lights",
-    "description": "Sleek panel lighting for contemporary interiors and commercial spaces.",
+    "title": "مصابيح الألواح",
+    "description": "إضاءة أنيقة ومميزة تناسب التصاميم الداخلية المعاصرة والمشاريع التجارية.",
     "image": "assets/images/panels.svg"
   },
   {
     "id": "controls",
-    "title": "Switches & Controls",
-    "description": "Modern control products for safe, intuitive electrical operation.",
+    "title": "المفاتيح وأنظمة التحكم",
+    "description": "حلول تحكم حديثة توفر سهولة التشغيل والأمان والمرونة في الاستخدام.",
     "image": "assets/images/controls.svg"
   }
 ]

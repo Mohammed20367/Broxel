@@ -53,8 +53,8 @@ function populateContactDetails() {
   const floatingWhatsapp = document.getElementById("floatingWhatsapp");
   const ctaWhatsappBtn = document.getElementById("ctaWhatsappBtn");
 
-  if (footerPhone) footerPhone.textContent = `Phone: ${BROXEL_CONFIG.phone}`;
-  if (footerEmail) footerEmail.textContent = `Email: ${BROXEL_CONFIG.email}`;
+  if (footerPhone) footerPhone.textContent = `الهاتف: ${BROXEL_CONFIG.phone}`;
+  if (footerEmail) footerEmail.textContent = `البريد: ${BROXEL_CONFIG.email}`;
   if (contactPhone) contactPhone.textContent = BROXEL_CONFIG.phone;
   if (contactEmail) contactEmail.textContent = BROXEL_CONFIG.email;
   if (contactAddress) contactAddress.textContent = BROXEL_CONFIG.address;
@@ -83,7 +83,7 @@ function initContactForm() {
     event.preventDefault();
     if (status) {
       status.className = "form-status success";
-      status.textContent = "Thanks for reaching out. We will get back to you soon.";
+      status.textContent = "شكرًا لتواصلك معنا. سنعاود التواصل معك قريبًا.";
     }
     form.reset();
   });

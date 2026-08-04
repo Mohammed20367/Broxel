@@ -1,85 +1,76 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Products | Broxel</title>
-  <meta name="description" content="Browse Broxel's full range of premium electrical products — flood lights, power supplies, track lights, panel lights, fans, smart locks and more." />
+  <title>المنتجات | بروكسل</title>
+  <meta name="description" content="استكشف كامل catalog بروكسل من الإضاءة وأنظمة الطاقة والمنتجات الذكية المتميزة." />
   <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/responsive.css" />
   <link rel="stylesheet" href="css/animations.css" />
 </head>
 <body>
-
   <header class="navbar" id="navbar">
     <div class="container navbar-inner">
       <a href="index.html" class="logo">
-        <img src="assets/logo/logo.svg" alt="Broxel Logo" />
+        <img src="assets/logo/logo.svg" alt="شعار بروكسل" />
         <span class="logo-text">BROXEL</span>
       </a>
       <nav class="nav-links" id="navLinks">
-        <a href="index.html">Home</a>
-        <a href="products.html" class="active">Products</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html" class="active">المنتجات</a>
+        <a href="about.html">عن الشركة</a>
+        <a href="contact.html">اتصل بنا</a>
       </nav>
-      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+      <button class="mobile-toggle" id="mobileToggle" aria-label="فتح القائمة">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <!-- Page Header -->
   <section class="page-header">
     <div class="container fade-in">
-      <p class="hero-eyebrow">Our Range</p>
-      <h1>All <span class="gold-text">Products</span></h1>
-      <p class="hero-subtitle">Explore Broxel's complete catalog across every category.</p>
+      <p class="hero-eyebrow">مجموعة شاملة</p>
+      <h1>أحدث <span class="gold-text">الحلول الكهربائية</span></h1>
+      <p class="hero-subtitle">اكتشف كتالوجًا متكاملًا يُعكس احترافية بروكسل في الإضاءة، القدرة، والتحكم الذكي.</p>
     </div>
   </section>
 
-  <!-- Search & Filter Bar -->
   <section class="filter-bar">
     <div class="container filter-bar-inner">
       <input
         type="text"
         id="productSearch"
         class="search-input"
-        placeholder="Search products..."
-        aria-label="Search products"
+        placeholder="ابحث عن حل مناسب..."
+        aria-label="البحث في المنتجات"
       />
-      <select id="categoryFilter" class="category-select" aria-label="Filter by category">
-        <option value="all">All Categories</option>
-        <!-- Options injected dynamically from data/categories.json -->
+      <select id="categoryFilter" class="category-select" aria-label="تصفية حسب الفئة">
+        <option value="all">جميع الفئات</option>
       </select>
     </div>
   </section>
 
-  <!-- Categories + Products (dynamically rendered) -->
   <section class="products-page-section">
     <div class="container">
-      <div id="categoriesContainer">
-        <!-- js/products.js renders one block per category:
-             category image, title, description, then a grid of product cards -->
-      </div>
+      <div id="categoriesContainer"></div>
 
       <p id="noResultsMessage" class="no-results" hidden>
-        No products match your search. Try a different keyword or category.
+        لا توجد منتجات تطابق بحثك. جرّب كلمة أو فئة مختلفة.
       </p>
     </div>
   </section>
 
-  <!-- CTA -->
   <section class="cta-section">
     <div class="container cta-inner fade-in">
-      <h2>Can't Find What You're Looking For?</h2>
-      <p>Our team can help you source the right product for your project.</p>
+      <h2>لم تجد الحل الذي يناسب مشروعك؟</h2>
+      <p>سيساعدك فريق بروكسل على اختيار المنتج الأنسب بدقة واحترافية، بما يحقق أفضل نتائج الأداء والتكلفة.</p>
       <div class="hero-buttons">
-        <a href="contact.html" class="btn btn-gold">Contact Us</a>
+        <a href="contact.html" class="btn btn-gold">تواصل معنا</a>
       </div>
     </div>
   </section>
@@ -88,35 +79,35 @@
     <div class="container footer-grid">
       <div class="footer-col">
         <a href="index.html" class="logo">
-          <img src="assets/logo/logo.svg" alt="Broxel Logo" />
+          <img src="assets/logo/logo.svg" alt="شعار بروكسل" />
           <span class="logo-text">BROXEL</span>
         </a>
-        <p>Premium electrical products for a smarter, brighter world.</p>
+        <p>منتجات كهربائية راقية تجمع بين الأداء المتقدم، التصميم المتميز، والموثوقية التي تفرض نفسها في كل مشروع.</p>
       </div>
       <div class="footer-col">
-        <h4>Quick Links</h4>
-        <a href="index.html">Home</a>
-        <a href="products.html">Products</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
+        <h4>روابط سريعة</h4>
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="about.html">عن الشركة</a>
+        <a href="contact.html">اتصل بنا</a>
       </div>
       <div class="footer-col" id="footerCategories">
-        <h4>Categories</h4>
+        <h4>الفئات</h4>
       </div>
       <div class="footer-col">
-        <h4>Contact</h4>
-        <p id="footerPhone">Phone: --</p>
-        <p id="footerEmail">Email: --</p>
-        <a id="footerWhatsapp" href="https://wa.me/201240017871" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <h4>التواصل</h4>
+        <p id="footerPhone">الهاتف: --</p>
+        <p id="footerEmail">البريد: --</p>
+        <a id="footerWhatsapp" href="https://wa.me/201240017871" target="_blank" rel="noopener">الدردشة عبر واتساب</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; <span id="year"></span> Broxel. All rights reserved.</p>
+      <p>&copy; <span id="year"></span> بروكسل. جميع الحقوق محفوظة.</p>
     </div>
   </footer>
 
-  <a id="floatingWhatsapp" href="https://wa.me/201240017871" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
-    <img src="assets/icons/whatsapp.svg" alt="WhatsApp" />
+  <a id="floatingWhatsapp" href="https://wa.me/201240017871" target="_blank" rel="noopener" class="whatsapp-float" aria-label="الدردشة عبر واتساب">
+    <img src="assets/icons/whatsapp.svg" alt="واتساب" />
   </a>
 
   <script src="js/config.js"></script>

@@ -210,9 +210,10 @@ async function renderFooterCategories() {
    HTML BUILDERS
 --------------------------------------------------- */
 function buildCategoryCardHTML(cat) {
+  const imagePath = resolveImagePath(cat.image, cat.id);
   return `
     <div class="category-card slide-up" data-category-id="${escapeAttr(cat.id)}">
-      <img src="${escapeAttr(cat.image)}" alt="${escapeAttr(cat.title)}" loading="lazy" />
+      <img src="${escapeAttr(imagePath)}" alt="${escapeAttr(cat.title)}" loading="lazy" />
       <div class="category-card-body">
         <h3>${escapeHTML(cat.title)}</h3>
         <p>${escapeHTML(cat.description)}</p>
@@ -227,13 +228,14 @@ function buildProductCardHTML(product) {
     .map((spec) => `<li>${escapeHTML(spec)}</li>`)
     .join("");
 
-  const waMessage = `Hello, I'm interested in "${product.name}" (ID: ${product.id}).`;
+  const waMessage = `مرحبًا، أنا مهتم بـ "${product.name}" (رقم: ${product.id}).`;
   const waLink = getWhatsappLink(waMessage);
+  const imagePath = resolveImagePath(product.image, product.category);
 
   return `
     <div class="product-card slide-up" data-product-id="${escapeAttr(product.id)}">
       <div class="product-card-image">
-        <img src="${escapeAttr(product.image)}" alt="${escapeAttr(product.name)}" loading="lazy" />
+        <img src="${escapeAttr(imagePath)}" alt="${escapeAttr(product.name)}" loading="lazy" />
       </div>
       <div class="product-card-body">
         <h3>${escapeHTML(product.name)}</h3>
@@ -243,7 +245,7 @@ function buildProductCardHTML(product) {
           <span class="product-price">${escapeHTML(product.price)}</span>
           <a href="${waLink}" target="_blank" class="whatsapp-btn">
             <img src="assets/icons/whatsapp.svg" alt="" />
-            WhatsApp
+            واتساب
           </a>
         </div>
       </div>
@@ -254,12 +256,13 @@ function buildProductCardHTML(product) {
 function buildCategoryBlockHTML(category, products) {
   const productsHTML = products.length
     ? products.map(buildProductCardHTML).join("")
-    : `<p class="no-results">No products in this category yet.</p>`;
+    : `<p class="no-results">لا توجد منتجات متاحة في هذه الفئة حاليًا.</p>`;
+  const imagePath = resolveImagePath(category.image, category.id);
 
   return `
     <div class="category-block" id="category-${escapeAttr(category.id)}">
       <div class="category-block-header fade-in">
-        <img src="${escapeAttr(category.image)}" alt="${escapeAttr(category.title)}" loading="lazy" />
+        <img src="${escapeAttr(imagePath)}" alt="${escapeAttr(category.title)}" loading="lazy" />
         <div class="category-block-header-text">
           <h2>${escapeHTML(category.title)}</h2>
           <p>${escapeHTML(category.description)}</p>
@@ -285,4 +288,22 @@ function escapeHTML(str) {
 
 function escapeAttr(str) {
   return escapeHTML(str).replace(/"/g, "&quot;");
+}
+
+function resolveImagePath(imagePath, fallbackKey) {
+  if (!imagePath) {
+    const fallbackMap = {
+      lighting: "assets/images/lighting.svg",
+      power: "assets/images/power.svg",
+      "smart-locks": "assets/images/locks.svg",
+      fans: "assets/images/fans.svg",
+      "panel-lights": "assets/images/panels.svg",
+      controls: "assets/images/controls.svg"
+    };
+    return fallbackMap[fallbackKey] || "assets/images/about.svg";
+  }
+
+  if (imagePath.startsWith("http") || imagePath.startsWith("data:")) return imagePath;
+  if (imagePath.startsWith("assets/") || imagePath.startsWith("images/")) return imagePath;
+  return `images/${imagePath}`;
 }

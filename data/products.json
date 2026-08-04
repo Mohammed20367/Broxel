@@ -1,56 +1,56 @@
 [
   {
     "id": "led-001",
-    "name": "Aurelia LED Panel",
-    "description": "Slim panel light with uniform illumination for offices and homes.",
-    "price": "From $48",
+    "name": "لوح إضاءة أوريليا",
+    "description": "حل إضاءة أنيق يوفر توزيعًا متوازنًا للضوء مع كفاءة تشغيل عالية في المساحات المكتبية والمنزلية.",
+    "price": "من 48 دولارًا",
     "category": "panel-lights",
     "image": "images/track-lights.png",
-    "specifications": ["3000K/4000K", "Energy efficient", "Low glare"]
+    "specifications": ["3000K/4000K", "كفاءة عالية", "تقليل الوهج"]
   },
   {
     "id": "pwr-001",
-    "name": "VoltPro Driver",
-    "description": "Compact power supply with overload protection for long-term stability.",
-    "price": "From $32",
+    "name": "محرك فولت برو",
+    "description": "مزود طاقة مدمج يوفر حماية ممتازة من التحميل الزائد مع ثبات طويل الأمد.",
+    "price": "من 32 دولارًا",
     "category": "power",
     "image": "assets/images/power.svg",
-    "specifications": ["Wide input range", "Safe operation", "Durable housing"]
+    "specifications": ["مدى إدخال واسع", "تشغيل آمن", "هيكل متين"]
   },
   {
     "id": "lock-001",
-    "name": "SecureLite Smart Lock",
-    "description": "Bluetooth-enabled locking system with tamper alerts and keypad access.",
-    "price": "From $89",
+    "name": "قفل سيكيور لايت الذكي",
+    "description": "نظام أمان متقدم يدعم التحكم عبر التطبيق مع تنبيهات ذكية ووصول آمن ومريح.",
+    "price": "من 89 دولارًا",
     "category": "smart-locks",
     "image": "images/smart-locks.png",
-    "specifications": ["App control", "Auto-lock", "Battery backup"]
+    "specifications": ["تحكم عبر التطبيق", "قفل تلقائي", "بطارية احتياطية"]
   },
   {
     "id": "fan-001",
-    "name": "Nova Ceiling Fan",
-    "description": "Modern ceiling fan with quiet motor and efficient airflow management.",
-    "price": "From $67",
+    "name": "مروحة نوفا السقفية",
+    "description": "مروحة حديثة تعمل بصوت هادئ وتوفر تدفق هواء ممتازًا مع كفاءة تشغيل عالية.",
+    "price": "من 67 دولارًا",
     "category": "fans",
     "image": "images/Fans.png",
-    "specifications": ["3-speed control", "Low noise", "Energy saving"]
+    "specifications": ["ثلاث سرعات", "صوت منخفض", "توفير طاقة"]
   },
   {
     "id": "ctrl-001",
-    "name": "Edge Touch Switch",
-    "description": "Minimalist wall switch with responsive touch controls and sleek finish.",
-    "price": "From $24",
+    "name": "مفتاح إيدج اللمسي",
+    "description": "مفتاح ذكي أنيق يقدم تجربة تشغيل سلسة مع لمسة عصرية ووسيلة تركيب سهلة.",
+    "price": "من 24 دولارًا",
     "category": "controls",
     "image": "assets/images/controls.svg",
-    "specifications": ["Touch sensitive", "Modern design", "Easy install"]
+    "specifications": ["استشعار باللمس", "تصميم عصري", "تركيب سهل"]
   },
   {
     "id": "led-002",
-    "name": "LumenGuard Flood Light",
-    "description": "High-output flood light ideal for exteriors and industrial applications.",
-    "price": "From $54",
+    "name": "مصباح لومين غارد الفيضي",
+    "description": "إضاءة خارجية قوية ومناسبة للمشاريع التجارية والصناعية التي تتطلب أداءً مستدامًا.",
+    "price": "من 54 دولارًا",
     "category": "lighting",
     "image": "images/track-lights.png",
-    "specifications": ["IP65 rated", "High brightness", "Weather resistant"]
+    "specifications": ["تصنيف IP65", "سطوع عالي", "مقاومة للطقس"]
   }
 ]
